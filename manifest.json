@@ -4,7 +4,7 @@
   "version": "1.1.0",
   "description": "带角色关系网与NPC态度系统的AI日演绎模拟器",
   "author": "you",
-  "entry": "https://raw.githubusercontent.com/yourname/simulation-sim-plugin/main/plugin.js",
+  "entry": "https://raw.githubusercontent.com/zzzrhdbh/simulation-sim-plugin/main/plugin.js",
   "hash": "",
   "permissions": [
     "persona:read",
